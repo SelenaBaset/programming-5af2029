@@ -1,0 +1,31 @@
+station_a,station_b,minutes
+Genève,Lausanne,36
+Lausanne,Fribourg,45
+Lausanne,Neuchâtel,38
+Lausanne,Sion,58
+Fribourg,Bern,22
+Neuchâtel,Bern,35
+Neuchâtel,Biel/Bienne,15
+Neuchâtel,La Chaux-de-Fonds,28
+La Chaux-de-Fonds,Biel/Bienne,40
+Biel/Bienne,Bern,26
+Biel/Bienne,Olten,37
+Bern,Olten,26
+Bern,Zürich HB,56
+Bern,Luzern,60
+Bern,Spiez,27
+Spiez,Interlaken Ost,21
+Spiez,Visp,26
+Visp,Brig,8
+Visp,Sion,26
+Olten,Basel SBB,28
+Olten,Zürich HB,31
+Olten,Luzern,37
+Basel SBB,Zürich HB,53
+Zürich HB,Luzern,41
+Zürich HB,Winterthur,22
+Winterthur,St. Gallen,40
+Zürich HB,Chur,75
+Zürich HB,Bellinzona,95
+Luzern,Bellinzona,95
+Bellinzona,Lugano,17
